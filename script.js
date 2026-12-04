@@ -1,16 +1,14 @@
 
 // ============================================
-// AAC ENERGY CONSULTANTS - MAIN JAVASCRIPT
-// ============================================
-
 // INDUSTRIAL ENERGY SOLUTIONS DATA
+// ============================================
 
 const solutions = [
 {
     id: "compressed-air",
     name: "Compressed Air Systems",
     icon: "fa-wind",
-    image: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=900&q=85",
+    image: "https://seeesb.com/data/1469/uploads/about-img-003.jpg",
     intro: "Compressed air systems supply pressurized air for pneumatic tools, automation, manufacturing and industrial processes.",
     waste: [
         "Air leakage from pipes, joints and connections.",
@@ -36,7 +34,7 @@ const solutions = [
     id: "hvac",
     name: "HVAC Systems – Chillers, AHUs & Cooling Towers",
     icon: "fa-temperature-half",
-    image: "https://images.unsplash.com/photo-1631545806609-9c3c6b3e7a12?auto=format&fit=crop&w=900&q=85",
+    image: "https://media.licdn.com/dms/image/v2/C561BAQFq3YOlPOBC4g/company-background_10000/company-background_10000/0/1638864954895/cms_engineering_pty_ltd_cover?e=2147483647&t=omrdOXJVqFsIbAtbUy2kyRpXoCHVCl8e7ILICXZFeDc&v=beta",
     intro: "Industrial HVAC systems control temperature, humidity and airflow using chillers, air handling units and cooling towers.",
     waste: [
         "Inefficient chiller operation.",
@@ -62,7 +60,7 @@ const solutions = [
     id: "pumps",
     name: "Pumps and Pumping Systems",
     icon: "fa-water",
-    image: "https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=900&q=85",
+    image: "https://www.3s-global.cc/Upfiles/news/2025112740267.webp",
     intro: "Industrial pumps move water, chemicals, oil and other fluids across manufacturing and processing systems.",
     waste: [
         "Oversized pumps operating inefficiently.",
@@ -88,7 +86,7 @@ const solutions = [
     id: "boiler",
     name: "Boiler and Steam Systems",
     icon: "fa-fire-flame-simple",
-    image: "https://images.unsplash.com/photo-1513828583688-c52646e5e1a0?auto=format&fit=crop&w=900&q=85",
+    image: "https://frankirounds.com/wp-content/uploads/2020/03/IMG_3952-1-1024x708.jpg",
     intro: "Industrial boilers generate steam used in heating, processing, sterilization and manufacturing applications.",
     waste: [
         "Heat loss through poor insulation.",
@@ -114,7 +112,7 @@ const solutions = [
     id: "motors",
     name: "Motor Efficiency Testing",
     icon: "fa-gears",
-    image: "https://images.unsplash.com/photo-1565608438257-fac3c27beb36?auto=format&fit=crop&w=900&q=85",
+    image: "https://media.gazetadopovo.com.br/2019/10/23104646/weg2.jpg",
     intro: "Electric motors drive industrial pumps, fans, compressors, conveyors and many other manufacturing machines.",
     waste: [
         "Use of inefficient electric motors.",
@@ -140,7 +138,7 @@ const solutions = [
     id: "heat-exchanger",
     name: "Heat Exchangers & Waste Heat Recovery",
     icon: "fa-temperature-high",
-    image: "https://images.unsplash.com/photo-1581092162384-8987c1d64718?auto=format&fit=crop&w=900&q=85",
+    image: "https://kommunikasjon.ntb.no/data/images/public/17819585/18871185/518d42c3-a594-4f43-876c-77e81937a41c-w_960.jpg",
     intro: "Heat exchangers transfer thermal energy between fluids and are used in industrial heating and cooling processes.",
     waste: [
         "Fouling and scaling on heat transfer surfaces.",
@@ -166,7 +164,7 @@ const solutions = [
     id: "heat-pump",
     name: "Low-Grade Heat Recovery Using Heat Pumps",
     icon: "fa-arrows-spin",
-    image: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=85",
+    image: "https://kommunikasjon.ntb.no/data/images/public/17819585/18871185/518d42c3-a594-4f43-876c-77e81937a41c-w_960.jpg",
     intro: "Industrial heat pumps capture low-temperature heat and upgrade it to a more useful temperature for heating applications.",
     waste: [
         "Low-grade heat discharged into the environment.",
@@ -191,7 +189,7 @@ const solutions = [
     id: "power-quality",
     name: "Power Quality Audit and Improvement",
     icon: "fa-plug-circle-bolt",
-    image: "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=900&q=85",
+    image: "https://static.wixstatic.com/media/25a63e_ea51857658e749f9bc406c23a561801c~mv2.jpg/v1/fill/w_612%2Ch_459%2Cal_c/25a63e_ea51857658e749f9bc406c23a561801c~mv2.jpg",
     intro: "Power quality describes the condition of electrical supply and its suitability for reliable industrial equipment operation.",
     waste: [
         "Poor power factor.",
@@ -217,7 +215,7 @@ const solutions = [
     id: "lighting",
     name: "Lighting Systems & Energy-Efficient LED Lighting",
     icon: "fa-lightbulb",
-    image: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=85",
+    image: "https://www.meteorelectrical.com/media/blog/Industrial_Lighting_1__1.jpg",
     intro: "Industrial lighting provides visibility and safe working conditions across production floors, warehouses and offices.",
     waste: [
         "Outdated and inefficient lamps.",
@@ -243,7 +241,7 @@ const solutions = [
     id: "dg-sets",
     name: "DG Sets",
     icon: "fa-gas-pump",
-    image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=85",
+    image: "https://seeesb.com/data/1469/uploads/about-img-003.jpg",
     intro: "Diesel generator sets provide backup electricity during grid interruptions and support selected industrial operations.",
     waste: [
         "Operating at unsuitable loading levels.",
@@ -269,7 +267,7 @@ const solutions = [
     id: "water-audit",
     name: "Water Audit & Water Treatment Solutions",
     icon: "fa-faucet-drip",
-    image: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=900&q=85",
+    image: "https://www.cityofpierre.org/ImageRepository/Document?documentID=4069",
     intro: "Industrial water management includes water sourcing, distribution, treatment, reuse and wastewater management.",
     waste: [
         "Leakage from pipes and valves.",
@@ -295,7 +293,7 @@ const solutions = [
     id: "electrical-safety",
     name: "Electrical Safety Audit",
     icon: "fa-shield-halved",
-    image: "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=900&q=85",
+    image: "https://static.wixstatic.com/media/25a63e_ea51857658e749f9bc406c23a561801c~mv2.jpg/v1/fill/w_612%2Ch_459%2Cal_c/25a63e_ea51857658e749f9bc406c23a561801c~mv2.jpg",
     intro: "Electrical safety audits assess industrial electrical installations to identify unsafe conditions and equipment risks.",
     waste: [
         "Loose electrical connections.",
